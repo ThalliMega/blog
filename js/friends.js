@@ -115,6 +115,7 @@ function initFriends() {
 		"https://www.xn--ghq663ao0ncr3a.top/",
 		"https://amfysky.top/",
 		"https://www.oboard.fun/",
+		"https://blog.uni.moe/",
 	];
 
 	for (let friend of friendList) {
